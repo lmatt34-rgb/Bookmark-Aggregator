@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file to config.json and fill in all values. See SETUP.md for instructions.",
+
+  "anthropic_api_key": "sk-ant-YOUR_KEY_HERE",
+
+  "notion_token": "ntn_YOUR_NOTION_INTEGRATION_TOKEN_HERE",
+
+  "reddit": {
+    "client_id":     "YOUR_REDDIT_CLIENT_ID",
+    "client_secret": "YOUR_REDDIT_CLIENT_SECRET",
+    "username":      "your_reddit_username",
+    "password":      "your_reddit_password"
+  },
+
+  "tiktok": {
+    "username":         "your_tiktok_email_or_phone",
+    "password":         "your_tiktok_password",
+    "tiktok_username":  "your_tiktok_handle_without_at"
+  },
+
+  "settings": {
+    "reddit_fetch_limit":  100,
+    "tiktok_scroll_passes": 5
+  }
+}
